@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Lấy theo ngưỡng ví dụ trong README, chốt trước khi đo task 3; với 30 task tiếng Việt, 5 điểm nghĩa là chỉ chấp nhận sai thêm tối đa 1 câu so với bản lớn nhất."
 }
